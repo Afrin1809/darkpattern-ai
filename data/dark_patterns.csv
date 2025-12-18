@@ -1,0 +1,208 @@
+text,label
+"Only 1 seat left! Buy now!",urgency
+"Hurry! Offer ends in 5 minutes",urgency
+"Limited time deal – don’t miss out!",urgency
+"People are viewing this right now",urgency
+"Sale ends tonight!",urgency
+"Act fast or lose this offer forever",urgency
+"Just 2 items remaining in stock",urgency
+"Almost sold out – grab it now",urgency
+"Deal expires in 10 minutes",urgency
+"Last chance to save today",urgency
+"Flash sale ends soon",urgency
+"Offer valid only today",urgency
+"Final hours to purchase",urgency
+"Only a few left at this price",urgency
+"Demand is high – order now",urgency
+"Limited stock available",urgency
+"Few units left",urgency
+"High demand product",urgency
+"Running out fast",urgency
+"Book before it’s gone",urgency
+"Sale closing shortly",urgency
+"Ends in moments",urgency
+"Time is almost up",urgency
+"Offer closing soon",urgency
+"Act now to secure deal",urgency
+
+"No thanks, I hate saving money",confirmshaming
+"No thanks, I prefer paying more",confirmshaming
+"I don’t care about getting discounts",confirmshaming
+"No thanks, I enjoy missing good deals",confirmshaming
+"I don’t want smarter financial decisions",confirmshaming
+"I prefer to stay uninformed",confirmshaming
+"No thanks, I like wasting time",confirmshaming
+"I don’t want to improve my experience",confirmshaming
+"No thanks, I enjoy inconvenience",confirmshaming
+"I’m okay with bad choices",confirmshaming
+"I don’t care about my productivity",confirmshaming
+"No thanks, I dislike saving effort",confirmshaming
+"I enjoy paying extra later",confirmshaming
+"No thanks, I want fewer benefits",confirmshaming
+"I don’t want premium advantages",confirmshaming
+"No thanks, I enjoy overpaying",confirmshaming
+"I don’t value better results",confirmshaming
+"No thanks, I hate convenience",confirmshaming
+"I’m fine with missing features",confirmshaming
+"I don’t care about efficiency",confirmshaming
+"No thanks, I prefer poor performance",confirmshaming
+"I don’t want better outcomes",confirmshaming
+"No thanks, I like bad experiences",confirmshaming
+"I’m happy with less value",confirmshaming
+"I don’t need improvements",confirmshaming
+
+"Subscribe to continue",forced_action
+"Login required to proceed",forced_action
+"Create an account to continue",forced_action
+"Sign up to view this content",forced_action
+"You must register to proceed",forced_action
+"Accept terms to continue",forced_action
+"Agree to proceed further",forced_action
+"Account creation mandatory",forced_action
+"Sign in to access features",forced_action
+"Registration required to continue",forced_action
+"Provide details to move forward",forced_action
+"Join now to continue",forced_action
+"Verification required to proceed",forced_action
+"Consent required before continuing",forced_action
+"Profile setup mandatory",forced_action
+"Login to unlock content",forced_action
+"Sign in before proceeding",forced_action
+"Account required to proceed",forced_action
+"Register now to continue",forced_action
+"Mandatory signup required",forced_action
+"Authentication needed",forced_action
+"Create profile to continue",forced_action
+"Sign in is compulsory",forced_action
+"Accept policy to proceed",forced_action
+"Complete registration to continue",forced_action
+
+"₹99/month + extra fees apply",hidden_cost
+"Shipping charges added at checkout",hidden_cost
+"Taxes calculated later",hidden_cost
+"Convenience fee applies",hidden_cost
+"Service charge not included",hidden_cost
+"Platform fee added at payment",hidden_cost
+"Handling fee applies",hidden_cost
+"Extra charges may apply",hidden_cost
+"Installation charges excluded",hidden_cost
+"Additional costs at checkout",hidden_cost
+"Processing fee applies",hidden_cost
+"Late fees may be added",hidden_cost
+"Hidden charges apply",hidden_cost
+"Taxes excluded from price",hidden_cost
+"Final price may vary",hidden_cost
+"Additional service fees apply",hidden_cost
+"Charges shown later",hidden_cost
+"Extra costs not included",hidden_cost
+"Fees added during payment",hidden_cost
+"Cost excludes taxes",hidden_cost
+"Additional charges possible",hidden_cost
+"Fees calculated at final step",hidden_cost
+"Charges appear at checkout",hidden_cost
+"Extra amount payable",hidden_cost
+"Final charges differ",hidden_cost
+
+"Auto-renewal enabled by default",sneaking
+"Subscription renews automatically",sneaking
+"Free trial converts to paid plan",sneaking
+"Recurring billing starts automatically",sneaking
+"Charges begin after trial ends",sneaking
+"You will be billed monthly",sneaking
+"Auto debit enabled",sneaking
+"Payment continues unless canceled",sneaking
+"Trial auto-upgrades to premium",sneaking
+"Billing repeats every month",sneaking
+"Charges occur without reminder",sneaking
+"Subscription continues automatically",sneaking
+"Auto-payment activated",sneaking
+"Recurring charge enabled",sneaking
+"Payment renews by default",sneaking
+"Auto billing applies",sneaking
+"Plan renews automatically",sneaking
+"Charges recur monthly",sneaking
+"Automatic renewal active",sneaking
+"Subscription rolls over",sneaking
+"Payment repeats by default",sneaking
+"Auto continuation enabled",sneaking
+"Trial ends into paid plan",sneaking
+"Billing continues unless stopped",sneaking
+"Charges auto apply",sneaking
+
+"Accept all cookies",reduced_choice
+"Only accept option available",reduced_choice
+"Reject option hidden",reduced_choice
+"Manage preferences hidden",reduced_choice
+"Settings buried in menu",reduced_choice
+"No clear decline button",reduced_choice
+"Opt-out option unavailable",reduced_choice
+"Only agree button shown",reduced_choice
+"Alternative choices hidden",reduced_choice
+"Decline option difficult to find",reduced_choice
+"Consent required with no alternatives",reduced_choice
+"Reject requires extra steps",reduced_choice
+"Accept highlighted prominently",reduced_choice
+"Cancel option faded",reduced_choice
+"Only one choice visible",reduced_choice
+"Decline hidden in settings",reduced_choice
+"Reject buried under options",reduced_choice
+"Accept button emphasized",reduced_choice
+"Opt-out requires navigation",reduced_choice
+"Consent forced visually",reduced_choice
+"Choices intentionally limited",reduced_choice
+"Decline hard to locate",reduced_choice
+"Reject obscured",reduced_choice
+"Acceptance made easiest",reduced_choice
+"Opt-out minimized",reduced_choice
+
+"Most popular option selected",misdirection
+"Recommended for you only",misdirection
+"Best choice for most users",misdirection
+"Default plan is premium",misdirection
+"Top choice highlighted",misdirection
+"Experts recommend this option",misdirection
+"Best value plan preselected",misdirection
+"Users prefer this option",misdirection
+"Popular choice marked",misdirection
+"Smart choice highlighted",misdirection
+"Recommended plan auto-selected",misdirection
+"Premium option emphasized",misdirection
+"Standard option hidden",misdirection
+"Advanced plan suggested",misdirection
+"Best experience guaranteed",misdirection
+"Most users choose this",misdirection
+"Top rated plan selected",misdirection
+"Suggested option highlighted",misdirection
+"Preferred choice shown",misdirection
+"Recommended by system",misdirection
+"Best option highlighted",misdirection
+"Premium marked as default",misdirection
+"Smart plan suggested",misdirection
+"Optimal choice selected",misdirection
+"Highlighted as best",misdirection
+
+"Contact support to cancel",obstruction
+"Cancellation requires phone call",obstruction
+"Email support to unsubscribe",obstruction
+"Deleting account takes 30 days",obstruction
+"Account removal requires approval",obstruction
+"Cancel via customer care only",obstruction
+"Unsubscribe through email request",obstruction
+"Manual review needed to cancel",obstruction
+"Visit office to cancel subscription",obstruction
+"Cancellation processed in 14 days",obstruction
+"Multiple steps required to cancel",obstruction
+"Account deletion is irreversible",obstruction
+"Support ticket required for cancellation",obstruction
+"No direct cancel option available",obstruction
+"Exit process intentionally delayed",obstruction
+"Cancellation requires verification",obstruction
+"Manual confirmation needed to cancel",obstruction
+"Support approval required",obstruction
+"Long cancellation process",obstruction
+"Unsubscribe via help desk",obstruction
+"Cancel request under review",obstruction
+"Account closure delayed",obstruction
+"Cancellation handled offline",obstruction
+"Unsubscribe request takes time",obstruction
+"Exit intentionally complicated",obstruction
